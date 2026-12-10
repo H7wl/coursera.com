@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сертификат по специальности: Microsoft AI &amp; ML Engineering | Coursera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue-primary: #0056D2;
+      --blue-hover: #00419E;
+      --blue-card-bg: #EBF3FF;
+      --text-main: #1F1F1F;
+      --text-secondary: #5B6780;
+      --border-light: #E5E7E8;
+      --tag-bg: #E8EEF7;
+      --tag-text: #273444;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text-main);
+      background-color: #FFFFFF;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--blue-primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Top Black Bar */
+    .top-bar {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-size: 13px;
+    }
+
+    .top-bar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      gap: 24px;
+      height: 36px;
+      align-items: center;
+    }
+
+    .top-bar a {
+      color: #E0E0E0;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      border-bottom: 3px solid transparent;
+      text-decoration: none;
+    }
+
+    .top-bar a.active {
+      color: #FFFFFF;
+      font-weight: 700;
+      border-bottom-color: #FFFFFF;
+    }
+
+    /* Main Navbar */
+    .navbar {
+      border-bottom: 1px solid var(--border-light);
+      background: #FFFFFF;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex: 1;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--blue-primary);
+      letter-spacing: -0.8px;
+      text-decoration: none !important;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 14px;
+      color: #373A3C;
+    }
+
+    .nav-links a {
+      color: #373A3C;
+      text-decoration: none;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      border: 1px solid #C2C7D0;
+      border-radius: 24px;
+      padding: 4px 4px 4px 16px;
+      flex: 1;
+      max-width: 400px;
+      height: 40px;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 14px;
+      font-family: inherit;
+    }
+
+    .search-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: var(--blue-primary);
+      border: none;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      color: #555;
+    }
+
+    .icon-badge {
+      position: relative;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .badge {
+      position: absolute;
+      top: -6px;
+      right: -8px;
+      background-color: #C8102E;
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 700;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-circle {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background-color: #0B2545;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+
+    .cert-type {
+      font-size: 13px;
+      color: #373A3C;
+      margin-bottom: 6px;
+    }
+
+    .page-title {
+      font-size: 32px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 28px;
+      letter-spacing: -0.3px;
+    }
+
+    /* Hero Two-Column Layout */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.08fr;
+      gap: 32px;
+      align-items: start;
+      margin-bottom: 36px;
+    }
+
+    /* Left Info Card */
+    .user-card {
+      background-color: var(--blue-card-bg);
+      border-radius: 4px;
+      padding: 28px;
+      display: flex;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .user-avatar-wrap {
+      position: relative;
+      width: 72px;
+      height: 72px;
+      flex-shrink: 0;
+    }
+
+    .user-avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background-color: #D7E2F1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .verified-check {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 22px;
+      height: 22px;
+      background-color: #FFFFFF;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+    }
+
+    .user-info h2 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .completion-date {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .time-est {
+      font-size: 13px;
+      color: #373A3C;
+      margin-bottom: 14px;
+    }
+
+    .verify-text {
+      font-size: 14px;
+      line-height: 1.45;
+      color: #2C2C2C;
+      margin-bottom: 20px;
+    }
+
+    .verify-text a {
+      text-decoration: underline;
+      color: #2C2C2C;
+    }
+
+    .courses-list-title {
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    .courses-list {
+      list-style: none;
+      font-size: 14px;
+      color: #2C2C2C;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    /* Partner CTA Bar */
+    .partner-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 8px 0 24px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .partner-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .partner-meta h3 {
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: underline;
+      margin-bottom: 2px;
+    }
+
+    .partner-meta .org {
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 4px;
+    }
+
+    .rating-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: #373A3C;
+    }
+
+    .stars {
+      color: #D97706;
+      letter-spacing: 1px;
+    }
+
+    .btn-primary {
+      background-color: var(--blue-primary);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 4px;
+      padding: 12px 20px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--blue-hover);
+    }
+
+    /* Right Certificate Visual Preview */
+    .cert-preview-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E5E9;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      display: grid;
+      grid-template-columns: 112px 1fr;
+      min-height: 410px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cert-ribbon {
+      background-color: #EEF2F5;
+      border-right: 1px solid #DDE3E8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+
+    .cert-ribbon-top {
+      background-color: #486375;
+      width: 100%;
+      padding: 20px 8px 26px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      clip-path: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%);
+    }
+
+    .coursera-seal {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 3px solid #D1DBE2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-weight: 700;
+      color: #1F1F1F;
+      font-size: 12px;
+      box-shadow: inset 0 0 0 3px #486375;
+    }
+
+    .ribbon-courses-count {
+      margin-top: 10px;
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+
+    .ribbon-course-list {
+      padding: 16px 10px;
+      font-size: 7.5px;
+      line-height: 1.35;
+      color: #2B3A42;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      width: 100%;
+    }
+
+    .cert-body {
+      padding: 24px 28px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .cert-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }
+
+    .ms-box {
+      border: 1px solid #E5E7E8;
+      padding: 10px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #5E5E5E;
+    }
+
+    .cert-date-small {
+      font-size: 10px;
+      color: #555;
+      margin-bottom: 4px;
+    }
+
+    .cert-recipient {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1F1F1F;
+      margin-bottom: 4px;
+    }
+
+    .cert-subtitle {
+      font-size: 10px;
+      color: #444;
+      margin-bottom: 8px;
+    }
+
+    .cert-main-title {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #1F1F1F;
+      margin-bottom: 10px;
+    }
+
+    .cert-desc {
+      font-size: 9px;
+      line-height: 1.45;
+      color: #333;
+      max-width: 280px;
+    }
+
+    .cert-middle {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .cert-sig {
+      padding-top: 12px;
+      min-width: 90px;
+    }
+
+    .cert-footer {
+      margin-top: 24px;
+      padding-top: 10px;
+      border-top: 1px solid #F0F2F4;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      font-size: 7px;
+      color: #666;
+    }
+
+    .cert-verify-url {
+      text-align: right;
+      word-break: break-all;
+      max-width: 150px;
+    }
+
+    .cert-verify-url a {
+      color: var(--blue-primary);
+      text-decoration: underline;
+    }
+
+    /* What you will learn */
+    .section-block {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+
+    .section-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 18px;
+    }
+
+    .learn-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px 28px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .learn-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      color: #2C2C2C;
+      line-height: 1.45;
+    }
+
+    .check-green {
+      color: #1A7F37;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    /* Skills */
+    .skills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-pill {
+      background-color: var(--tag-bg);
+      color: var(--tag-text);
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 16px;
+      font-weight: 400;
+    }
+
+    /* Course Certificates Section */
+    .courses-section {
+      margin-top: 44px;
+      margin-bottom: 64px;
+    }
+
+    .courses-section h2 {
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .courses-section .sub {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 32px;
+    }
+
+    .course-cert-item {
+      margin-bottom: 32px;
+    }
+
+    .course-cert-item h3 {
+      font-size: 26px;
+      font-weight: 400;
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    .course-cert-item p {
+      font-size: 14px;
+      color: #2C2C2C;
+      margin-bottom: 6px;
+    }
+
+    .view-cert-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--blue-primary);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-light);
+      background-color: #FAFAFA;
+      padding: 48px 24px 32px;
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      margin-bottom: 48px;
+    }
+
+    .footer-col h4 {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--text-main);
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-col a {
+      color: #373A3C;
+      font-size: 13px;
+    }
+
+    .store-badges {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .store-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #000000;
+      color: #FFFFFF !important;
+      padding: 8px 14px;
+      border-radius: 6px;
+      width: 155px;
+      text-decoration: none !important;
+    }
+
+    .store-badge small {
+      display: block;
+      font-size: 9px;
+      line-height: 1;
+      opacity: 0.85;
+    }
+
+    .store-badge strong {
+      font-size: 14px;
+      line-height: 1.2;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border-light);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: #555;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 14px;
+    }
+
+    .social-circle {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: #1F1F1F;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none !important;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .nav-links, .search-box {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <a href="#" class="active">для частных лиц</a>
+      <a href="#">для компаний</a>
+      <a href="#">для университетов</a>
+      <a href="#">для государственных учреждений</a>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <div class="nav-left">
+        <a href="#" class="logo">coursera</a>
+        <nav class="nav-links">
+          <a href="#">Изучить ▾</a>
+          <a href="#">Мое обучение</a>
+          <a href="#">Степени</a>
+        </nav>
+        <div class="search-box">
+          <input type="text" placeholder="Чему вы хотите научиться?">
+          <button class="search-btn" aria-label="Поиск">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <span class="icon-badge" title="Помощь">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+        </span>
+        <span class="icon-badge" title="Корзина">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="badge">1</span>
+        </span>
+        <span class="icon-badge" title="Язык">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+        </span>
+        <span class="icon-badge" title="Уведомления">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+            <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+          </svg>
+          <span class="badge">2</span>
+        </span>
+        <div class="avatar-circle">Z</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <div class="cert-type">Сертификат по специальности</div>
+    <h1 class="page-title">Microsoft AI &amp; ML Engineering</h1>
+
+    <div class="hero-grid">
+      <!-- Left Column -->
+      <div>
+        <div class="user-card">
+          <div class="user-avatar-wrap">
+            <div class="user-avatar">
+              <svg width="46" height="46" viewBox="0 0 24 24" fill="#FFFFFF">
+                <circle cx="12" cy="8" r="4"></circle>
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"></path>
+              </svg>
+            </div>
+            <div class="verified-check">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1F1F1F" stroke-width="3">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+          </div>
+
+          <div class="user-info">
+            <h2>Пройден пользователем Adil Belibaev</h2>
+            <div class="completion-date">8 декабря 2026 г.</div>
+            <div class="time-est">Ориентировочное время на прохождение: 6 мес., 7 ч. в неделю</div>
+            <p class="verify-text">
+              Аккаунт пользователя Adil Belibaev подтвержден. Coursera выдает сертификаты после успешного прохождения специализации
+              <a href="#">Microsoft AI &amp; ML Engineering</a>, предоставленной партнером Microsoft.
+            </p>
+            <div class="courses-list-title">Сертификаты о прохождении курса получены</div>
+            <ul class="courses-list">
+              <li>Foundations of AI and Machine Learning</li>
+              <li>AI and Machine Learning Algorithms and Techniques</li>
+              <li>Building Intelligent Troubleshooting Agents</li>
+              <li>Microsoft Azure for AI and Machine Learning</li>
+              <li>Advanced AI and Machine Learning Techniques and Capstone</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="partner-bar">
+          <div class="partner-left">
+            <!-- Microsoft 4-color logo -->
+            <svg width="36" height="36" viewBox="0 0 24 24">
+              <rect x="1" y="1" width="10" height="10" fill="#F25022"/>
+              <rect x="13" y="1" width="10" height="10" fill="#7FBA00"/>
+              <rect x="1" y="13" width="10" height="10" fill="#00A4EF"/>
+              <rect x="13" y="13" width="10" height="10" fill="#FFB900"/>
+            </svg>
+            <div class="partner-meta">
+              <h3>Microsoft AI &amp; ML Engineering</h3>
+              <div class="org">Microsoft</div>
+              <div class="rating-row">
+                <span class="stars">★★★★☆</span>
+                <span><strong>4.6</strong> (оценок: 422) | Уже зарегистрировано: 65 042</span>
+              </div>
+            </div>
+          </div>
+          <button class="btn-primary">Участвовать бесплатно</button>
+        </div>
+      </div>
+
+      <!-- Right Column: Certificate Preview -->
+      <div class="cert-preview-card">
+        <div class="cert-ribbon">
+          <div class="cert-ribbon-top">
+            <div class="coursera-seal">coursera</div>
+            <div class="ribbon-courses-count">5 Courses</div>
+          </div>
+          <div class="ribbon-course-list">
+            <div>Foundations of AI and Machine Learning</div>
+            <div>AI and Machine Learning Algorithms and Techniques</div>
+            <div>Building Intelligent Troubleshooting Agents</div>
+            <div>Microsoft Azure for AI and Machine Learning</div>
+            <div>Advanced AI and Machine Learning Techniques and Capstone</div>
+          </div>
+        </div>
+
+        <div class="cert-body">
+          <div>
+            <div class="cert-top-row">
+              <div class="ms-box">
+                <svg width="26" height="26" viewBox="0 0 24 24">
+                  <rect x="1" y="1" width="10" height="10" fill="#F25022"/>
+                  <rect x="13" y="1" width="10" height="10" fill="#7FBA00"/>
+                  <rect x="1" y="13" width="10" height="10" fill="#00A4EF"/>
+                  <rect x="13" y="13" width="10" height="10" fill="#FFB900"/>
+                </svg>
+                <span>Microsoft</span>
+              </div>
+            </div>
+
+            <div class="cert-middle">
+              <div>
+                <div class="cert-date-small">Dec 8, 2026</div>
+                <div class="cert-recipient">Adil Belibaev</div>
+                <div class="cert-subtitle">has successfully completed the online Professional Certificate</div>
+                <div class="cert-main-title">Microsoft AI &amp; ML<br>Engineering</div>
+                <p class="cert-desc">
+                  This comprehensive program is designed to equip students with the knowledge and skills required to navigate the ever-evolving world of artificial intelligence and machine learning (AI &amp; ML). Comprising five courses, the program covers a broad spectrum of AI &amp; ML topics, from foundational infrastructure to advanced applications and real-world deployment. Each course builds on the previous one, providing students with both theoretical understanding and hands-on experience, ensuring they are prepared for the challenges and opportunities in the AI &amp; ML field.
+                </p>
+              </div>
+              <div class="cert-sig">
+                <div style="display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#5E5E5E;">
+                  <svg width="16" height="16" viewBox="0 0 24 24">
+                    <rect x="1" y="1" width="10" height="10" fill="#F25022"/>
+                    <rect x="13" y="1" width="10" height="10" fill="#7FBA00"/>
+                    <rect x="1" y="13" width="10" height="10" fill="#00A4EF"/>
+                    <rect x="13" y="13" width="10" height="10" fill="#FFB900"/>
+                  </svg>
+                  Microsoft
+                </div>
+                <div style="font-size:8px;color:#777;margin-top:4px;">Microsoft</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-footer">
+            <div>
+              The online specialization named in this certificate may draw on material from courses taught on-campus, but the included courses are not equivalent to on-campus courses. Participation in this online specialization does not constitute enrollment at this university.
+            </div>
+            <div class="cert-verify-url">
+              Verify this certificate at:<br>
+              <a href="#">https://coursera.org/verify/professional-cert/94IESWDWNNGD</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- What you will learn -->
+    <section class="section-block">
+      <div class="section-label">Чему вы научитесь</div>
+      <div class="learn-grid">
+        <div class="learn-item">
+          <svg class="check-green" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <div>Design and Implement AI &amp; ML Infrastructure: Develop environments, including data pipelines, model development frameworks, and deployment platforms.</div>
+        </div>
+        <div class="learn-item">
+          <svg class="check-green" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <div>Master AI &amp; ML Algorithms and Techniques: Apply supervised, unsupervised, reinforcement learning, and deep learning methods to solve challenges.</div>
+        </div>
+        <div class="learn-item">
+          <svg class="check-green" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <div>Develop Intelligent Troubleshooting Agents: Create AI-powered agents capable of diagnosing and resolving issues autonomously.</div>
+        </div>
+        <div class="learn-item">
+          <svg class="check-green" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <div>Leverage Microsoft Azure for AI &amp; ML Workflows: Set up, manage, and optimize the entire AI &amp; ML lifecycle using Azure.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section-block">
+      <div class="section-label">Приобретаемые навыки</div>
+      <div class="skills-wrap">
+        <span class="skill-pill">Reinforcement Learning</span>
+        <span class="skill-pill">Responsible AI</span>
+        <span class="skill-pill">MLOps (Machine Learning Operations)</span>
+        <span class="skill-pill">Model Optimization</span>
+        <span class="skill-pill">Model Deployment</span>
+        <span class="skill-pill">Data Preprocessing</span>
+        <span class="skill-pill">Data Management</span>
+        <span class="skill-pill">Agentic systems</span>
+        <span class="skill-pill">Generative AI Agents</span>
+        <span class="skill-pill">Artificial Intelligence and Machine Learning (AI/ML)</span>
+        <span class="skill-pill">Deep Learning</span>
+        <span class="skill-pill">Generative AI</span>
+      </div>
+    </section>
+
+    <!-- Course Certificates -->
+    <section class="courses-section">
+      <h2>Сертификаты о прохождении курсов</h2>
+      <div class="sub">Предоставляются после успешного окончания каждого курса специализации</div>
+
+      <div class="course-cert-item">
+        <h3>Foundations of AI and Machine Learning</h3>
+        <p>Microsoft</p>
+        <p>Преподаватели: Microsoft</p>
+        <p>Completed by: Adil Belibaev by 8 декабря 2026 г.</p>
+        <p>5 weeks of study, 7-8 hours/week</p>
+        <a href="#" class="view-cert-link">Посмотреть сертификат ›</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Coursera</h4>
+          <ul>
+            <li><a href="#">О проекте</a></li>
+            <li><a href="#">Руководство</a></li>
+            <li><a href="#">Карьера</a></li>
+            <li><a href="#">Каталог</a></li>
+            <li><a href="#">Coursera Plus</a></li>
+            <li><a href="#">Профессиональные сертификаты</a></li>
+            <li><a href="#">Степени</a></li>
+            <li><a href="#">Для организаций</a></li>
+            <li><a href="#">Для правительственных организаций</a></li>
+            <li><a href="#">Для стационара</a></li>
+            <li><a href="#">Стать партнером</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Сообщество</h4>
+          <ul>
+            <li><a href="#">Учащиеся</a></li>
+            <li><a href="#">Партнеры</a></li>
+            <li><a href="#">Бета-тестировщики</a></li>
+            <li><a href="#">Блог</a></li>
+            <li><a href="#">Подкаст Coursera</a></li>
+            <li><a href="#">Технический блог</a></li>
+            <li><a href="#">Социальное воздействие</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Еще</h4>
+          <ul>
+            <li><a href="#">Пресса</a></li>
+            <li><a href="#">Инвесторы</a></li>
+            <li><a href="#">Условия</a></li>
+            <li><a href="#">Конфиденциальность</a></li>
+            <li><a href="#">Помощь</a></li>
+            <li><a href="#">Доступность</a></li>
+            <li><a href="#">Контакты</a></li>
+            <li><a href="#">Статьи</a></li>
+            <li><a href="#">Справочник</a></li>
+            <li><a href="#">Филиалы</a></li>
+            <li><a href="#">Заявление о современном рабстве</a></li>
+            <li><a href="#">Центр предпочтений файлов cookie</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Мобильное приложение</h4>
+          <div class="store-badges">
+            <a href="#" class="store-badge">
+              <span></span>
+              <div>
+                <small>Загрузите в</small>
+                <strong>App Store</strong>
+              </div>
+            </a>
+            <a href="#" class="store-badge">
+              <span>▶</span>
+              <div>
+                <small>ДОСТУПНО В</small>
+                <strong>Google Play</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© Coursera Inc., 2026 Все права защищены.</div>
+        <div class="social-icons">
+          <a href="#" class="social-circle" aria-label="Facebook">f</a>
+          <a href="#" class="social-circle" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-circle" aria-label="Twitter">X</a>
+          <a href="#" class="social-circle" aria-label="YouTube">▶</a>
+          <a href="#" class="social-circle" aria-label="Instagram">ig</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
